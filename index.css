@@ -356,3 +356,16 @@ h3,h4{ font-weight:600; color:var(--ink); }
   .exp-main{ grid-template-columns:1fr; }
   .exp-row{ grid-template-columns:1fr; }
 }
+
+/* ---------- skill proficiency bars ---------- */
+.sbars{ display:grid; gap:13px; }
+.sbar-top{ display:flex; justify-content:space-between; font-size:13.5px; font-weight:500; color:var(--ink); margin-bottom:5px; }
+.sbar-pct{ color:var(--navy-2); font-weight:600; font-variant-numeric:tabular-nums; }
+.sbar-track{ height:8px; background:var(--chip); border-radius:8px; overflow:hidden; }
+.sbar-fill{ position:relative; width:0; height:100%; border-radius:8px; overflow:hidden;
+  background:linear-gradient(90deg, var(--navy), var(--navy-2) 60%, #FF4D79);
+  transition:width 2.2s cubic-bezier(.22,.8,.3,1); }
+.sbar-fill::after{ content:''; position:absolute; inset:0; width:40%;
+  background:linear-gradient(90deg, transparent, rgba(255,255,255,.55), transparent);
+  animation:barShine 3.5s ease-in-out infinite; }
+@keyframes barShine{ 0%{ transform:translateX(-120%); } 100%{ transform:translateX(320%); } }
