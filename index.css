@@ -70,7 +70,7 @@ h3,h4{ font-weight:600; color:var(--ink); }
 .hero-social{ display:flex; gap:14px; justify-content:center; }
 .hero-social a{ width:44px; height:44px; border-radius:50%; display:grid; place-items:center; color:#fff; border:1px solid rgba(255,255,255,.35); font-size:18px; transition:all .25s ease; }
 .hero-social a:hover{ background:#fff; color:var(--navy); transform:translateY(-3px); }
-.scroll-hint{ position:absolute; bottom:26px; left:50%; transform:translateX(-50%); color:#fff; font-size:34px; z-index:1; animation:bounce 2s infinite; }
+.scroll-hint{ position:absolute; bottom:26px; left:50%; transform:translateX(-50%); color:#fff; font-size:34px; z-index:1; animation:bounce 3s infinite; }
 @keyframes bounce{ 0%,100%{ transform:translate(-50%,0); } 50%{ transform:translate(-50%,8px); } }
 
 /* ---------- sections ---------- */
@@ -214,7 +214,7 @@ h3,h4{ font-weight:600; color:var(--ink); }
 /* ---------- about photo: gradient ring, perfectly aligned ---------- */
 .about-photo{ position:relative; justify-self:center; width:320px; height:320px; padding:6px; border-radius:28px;
   background:linear-gradient(135deg, var(--red), #FF8FB1, var(--navy-2), var(--navy));
-  background-size:300% 300%; animation:ringShift 8s ease infinite, floatY 6s ease-in-out infinite;
+  background-size:300% 300%; animation:ringShift 14s ease infinite, floatY 9s ease-in-out infinite;
   box-shadow:0 20px 40px rgba(3,37,108,.18); }
 .about-photo::before{ display:none; }
 .about-photo img{ width:100%; height:100%; object-fit:cover; border-radius:22px; border:4px solid #fff; box-shadow:none; }
@@ -228,7 +228,7 @@ h3,h4{ font-weight:600; color:var(--ink); }
   box-shadow:0 8px 24px rgba(255,255,255,.18), inset 0 0 0 1px rgba(255,255,255,.8); font-weight:600; }
 .btn-spark::after{ content:''; position:absolute; top:0; left:-75%; width:50%; height:100%;
   background:linear-gradient(120deg, transparent, rgba(255,255,255,.95), transparent); transform:skewX(-20deg);
-  animation:shine 3.2s ease-in-out infinite; }
+  animation:shine 5.5s ease-in-out infinite; }
 .btn-spark:hover{ transform:translateY(-3px); box-shadow:0 12px 30px rgba(150,190,255,.45); color:var(--navy); }
 .btn-spark .fa{ color:var(--red); }
 .btn-glass{ color:#fff; background:rgba(255,255,255,.08); border:1px solid rgba(255,255,255,.45); backdrop-filter:blur(6px); }
@@ -238,7 +238,7 @@ h3,h4{ font-weight:600; color:var(--ink); }
 /* sparkles in hero */
 .sparkles{ position:absolute; inset:0; pointer-events:none; z-index:1; }
 .sparkles i{ position:absolute; width:6px; height:6px; background:#fff; border-radius:50%;
-  box-shadow:0 0 10px 2px rgba(255,255,255,.8); opacity:0; animation:twinkle 3s ease-in-out infinite; }
+  box-shadow:0 0 10px 2px rgba(255,255,255,.8); opacity:0; animation:twinkle 5s ease-in-out infinite; }
 .sparkles i:nth-child(1){ top:22%; left:18%; animation-delay:0s; }
 .sparkles i:nth-child(2){ top:30%; left:80%; animation-delay:.6s; }
 .sparkles i:nth-child(3){ top:68%; left:12%; animation-delay:1.2s; }
@@ -248,7 +248,7 @@ h3,h4{ font-weight:600; color:var(--ink); }
 .sparkles i:nth-child(7){ top:45%; left:30%; animation-delay:2.1s; width:4px; height:4px; }
 @keyframes twinkle{ 0%,100%{ opacity:0; transform:scale(.3); } 50%{ opacity:1; transform:scale(1.2); } }
 .hero-name{ background:linear-gradient(90deg,#fff 0%,#fff 40%,#FFB3C7 50%,#fff 60%,#fff 100%); background-size:250% 100%;
-  -webkit-background-clip:text; background-clip:text; color:transparent; animation:nameShine 6s linear infinite; }
+  -webkit-background-clip:text; background-clip:text; color:transparent; animation:nameShine 10s linear infinite; }
 @keyframes nameShine{ 0%{ background-position:100% 0; } 100%{ background-position:-150% 0; } }
 
 /* ---------- experience: tabs ---------- */
@@ -300,7 +300,7 @@ h3,h4{ font-weight:600; color:var(--ink); }
 .tags li{ transition:transform .2s ease, background .2s ease; }
 .tags li:hover{ transform:translateY(-2px); background:#DCE6F7; }
 .section-head h2::after{ content:''; display:block; width:56px; height:4px; border-radius:4px; margin:14px auto 0;
-  background:linear-gradient(90deg,var(--red),var(--navy-2)); background-size:200% 100%; animation:barMove 3s linear infinite; }
+  background:linear-gradient(90deg,var(--red),var(--navy-2)); background-size:200% 100%; animation:barMove 6s linear infinite; }
 .section-head.left h2::after{ margin-left:0; }
 @keyframes barMove{ 0%{ background-position:0 0; } 100%{ background-position:200% 0; } }
 .contact{ background-size:200% 200%; animation:ringShift 12s ease infinite; }
