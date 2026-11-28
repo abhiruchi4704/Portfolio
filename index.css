@@ -321,3 +321,38 @@ h3,h4{ font-weight:600; color:var(--ink); }
   .exp-panels{ padding:22px; }
 }
 .about-photo-wrap{ justify-self:center; }
+
+/* =========================================================
+   v3: circular photo, experience shown all at once
+   ========================================================= */
+.about-photo{ border-radius:50%; padding:7px; }
+.about-photo img{ border-radius:50%; }
+
+.exp-all{ max-width:1100px; margin:0 auto; display:grid; gap:24px; }
+.exp-main{ display:grid; grid-template-columns:380px 1fr; gap:24px; }
+.exp-main-left,.exp-main-right,.exp-card{ background:#fff; border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow); padding:28px;
+  transition:transform .25s ease, box-shadow .25s ease; }
+.exp-main-left{ background:linear-gradient(160deg,#fff 0%,#F3F7FF 100%); }
+.exp-main-left:hover,.exp-main-right:hover,.exp-card:hover{ transform:translateY(-5px); box-shadow:var(--shadow-lg); }
+.exp-main .exp-head,.exp-card .exp-head{ margin-bottom:12px; }
+.exp-co{ color:var(--red); font-weight:500; font-size:15px; }
+.exp-head h3{ font-size:19px; }
+.exp-meta{ display:flex; gap:12px; align-items:center; flex-wrap:wrap; margin-bottom:18px; }
+.exp-main .exp-highlights{ grid-template-columns:repeat(2,1fr); }
+.exp-main-right .exp-list{ margin:0; }
+.exp-main-right .exp-list li{ margin-bottom:12px; }
+.exp-row{ display:grid; grid-template-columns:repeat(3,1fr); gap:24px; }
+.exp-card{ display:flex; flex-direction:column; border-top:4px solid var(--navy-2); }
+.exp-card:nth-child(1){ border-top-color:#FF462D; }
+.exp-card:nth-child(2){ border-top-color:#01937C; }
+.exp-card:nth-child(3){ border-top-color:#5F259F; }
+.exp-card .exp-head h3{ font-size:17px; }
+.exp-card .exp-logo{ flex-basis:48px; height:48px; font-size:16px; }
+.exp-text{ color:var(--muted); font-size:14.5px; margin-bottom:16px; flex:1; }
+.exp-logo{ transition:transform .3s ease; }
+.exp-main-left:hover .exp-logo,.exp-card:hover .exp-logo{ transform:rotate(-8deg) scale(1.08); }
+
+@media (max-width: 960px){
+  .exp-main{ grid-template-columns:1fr; }
+  .exp-row{ grid-template-columns:1fr; }
+}

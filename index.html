@@ -72,14 +72,14 @@
       <h2>Engineer who enjoys the hard problems in production</h2>
     </div>
     <div class="about-grid">
-      <div class="about-photo-wrap" data-aos="zoom-in">
+      <div class="about-photo-wrap" data-aos="fade-right">
         <div class="about-photo"><img src="images/profile-linkedin.jpg" alt="Abhiruchi Verma"></div>
       </div>
       <div class="about-text" data-aos="fade-left" data-aos-delay="150">
         <p>I'm a backend-focused <b>Software Engineer</b> with ~3 years of experience building and running production systems in Java at <b>Societe Generale</b>.</p>
         <p>My day-to-day is Java, RESTful APIs, Microservices, Spring Boot, Apache Kafka, Redis and MySQL. I enjoy integrating services, digging into production issues to find the root cause, and tuning high-throughput applications so they stay fast and reliable.</p>
         <p class="about-interests">Outside work: <span><i class="fa fa-laptop"></i> Coding</span> <span><i class="fa fa-music"></i> Music</span> <span><i class="fa fa-camera"></i> Photography</span></p>
-        <div class="stats" data-aos="zoom-in-up" data-aos-delay="250">
+        <div class="stats" data-aos="fade-left" data-aos-delay="250">
           <div class="stat"><strong><span class="count" data-to="3">3</span> yrs</strong><span>Industry experience</span></div>
           <div class="stat"><strong><span class="count" data-to="15">15</span>+</strong><span>High-priority issues resolved</span></div>
           <div class="stat"><strong><span class="count" data-to="30">30</span>%</strong><span>Faster responses with Redis</span></div>
@@ -98,41 +98,28 @@
       <h2>Where I've worked</h2>
     </div>
 
-    <div class="exp" data-aos="fade-up">
-      <div class="exp-tabs" role="tablist">
-        <button class="exp-tab active" data-tab="sg" role="tab">
-          <span class="exp-tab-co">Societe Generale</span>
-          <span class="exp-tab-date">2024 – Present</span>
-        </button>
-        <button class="exp-tab" data-tab="ky" role="tab">
-          <span class="exp-tab-co">Kyndryl</span>
-          <span class="exp-tab-date">2023</span>
-        </button>
-        <button class="exp-tab" data-tab="su" role="tab">
-          <span class="exp-tab-co">Suggaa</span>
-          <span class="exp-tab-date">Internship</span>
-        </button>
-        <button class="exp-tab" data-tab="pp" role="tab">
-          <span class="exp-tab-co">PhonePe × Crio</span>
-          <span class="exp-tab-date">2022</span>
-        </button>
-      </div>
+    <div class="exp-all">
 
-      <div class="exp-panels">
-        <div class="exp-panel active" id="sg" role="tabpanel">
+      <!-- Societe Generale: header + highlights from left, bullets from right -->
+      <div class="exp-main">
+        <div class="exp-main-left" data-aos="fade-right">
           <div class="exp-head">
             <div class="exp-logo">SG</div>
             <div>
-              <h3>Software Engineer <span>@ Societe Generale</span></h3>
-              <p class="exp-meta"><i class="fa fa-calendar"></i> Jan 2024 – Present &nbsp;·&nbsp; <i class="fa fa-map-marker"></i> Bangalore</p>
+              <h3>Software Engineer</h3>
+              <p class="exp-co">Societe Generale</p>
             </div>
           </div>
+          <p class="exp-meta"><span class="pill current">Jan 2024 – Present</span> <span><i class="fa fa-map-marker"></i> Bangalore</span></p>
           <div class="exp-highlights">
             <div><strong>15%</strong><span>less downtime</span></div>
             <div><strong>30%</strong><span>faster responses</span></div>
             <div><strong>15+</strong><span>P1 issues resolved</span></div>
             <div><strong>10+</strong><span>solutions shipped</span></div>
           </div>
+          <ul class="tags"><li>Java</li><li>Spring Boot</li><li>Kafka</li><li>Redis</li><li>MySQL</li><li>JWT</li><li>Microservices</li></ul>
+        </div>
+        <div class="exp-main-right" data-aos="fade-left">
           <ul class="exp-list">
             <li>Integrated <b>Apache Kafka</b> for real-time event streaming across microservices, ensuring high-throughput message handling and scalability.</li>
             <li>Reduced system downtime by <b>15%</b> through proactive support and root cause analysis, resolving <b>15+ high-priority production issues</b>.</li>
@@ -143,55 +130,51 @@
             <li>Supported archival of logs to <b>S3-compatible object storage</b> for backup and retention.</li>
             <li>Delivered <b>10+ backend solutions</b> in Agile/Scrum sprints with business teams.</li>
           </ul>
-          <ul class="tags"><li>Java</li><li>Spring Boot</li><li>Kafka</li><li>Redis</li><li>MySQL</li><li>JWT</li><li>Microservices</li></ul>
         </div>
+      </div>
 
-        <div class="exp-panel" id="ky" role="tabpanel">
+      <!-- earlier roles: left / bottom / right -->
+      <div class="exp-row">
+        <div class="exp-card" data-aos="fade-right">
           <div class="exp-head">
             <div class="exp-logo ky">K</div>
             <div>
-              <h3>Associate Technical Engineer <span>@ Kyndryl</span></h3>
-              <p class="exp-meta"><i class="fa fa-calendar"></i> Sep 2023 – Dec 2023 &nbsp;·&nbsp; <i class="fa fa-map-marker"></i> Bangalore</p>
+              <h3>Associate Technical Engineer</h3>
+              <p class="exp-co">Kyndryl</p>
             </div>
           </div>
-          <ul class="exp-list">
-            <li>Hands-on experience with <b>mainframe technologies</b> (JCL, JES, IPL, VSAM datasets).</li>
-            <li>Worked on system maintenance and <b>performance optimization</b>.</li>
-          </ul>
-          <ul class="tags"><li>Mainframe</li><li>JCL</li><li>JES</li><li>VSAM</li></ul>
+          <p class="exp-meta"><span class="pill">Sep – Dec 2023</span> <span><i class="fa fa-map-marker"></i> Bangalore</span></p>
+          <p class="exp-text">Hands-on experience with mainframe technologies (JCL, JES, IPL, VSAM datasets) for system maintenance and performance optimization.</p>
+          <ul class="tags"><li>Mainframe</li><li>JCL</li><li>VSAM</li></ul>
         </div>
 
-        <div class="exp-panel" id="su" role="tabpanel">
+        <div class="exp-card" data-aos="fade-up" data-aos-delay="150">
           <div class="exp-head">
             <div class="exp-logo su">S</div>
             <div>
-              <h3>Developer Intern <span>@ Suggaa</span></h3>
-              <p class="exp-meta"><i class="fa fa-map-marker"></i> Bangalore</p>
+              <h3>Developer Intern</h3>
+              <p class="exp-co">Suggaa</p>
             </div>
           </div>
-          <ul class="exp-list">
-            <li>Developed responsive <b>React.js</b> UIs.</li>
-            <li>Improved <b>component reusability</b> for faster page loads and better user engagement.</li>
-          </ul>
-          <ul class="tags"><li>React.js</li><li>JavaScript</li><li>HTML/CSS</li></ul>
+          <p class="exp-meta"><span class="pill">Internship</span> <span><i class="fa fa-map-marker"></i> Bangalore</span></p>
+          <p class="exp-text">Developed responsive React.js UIs, improving component reusability for faster page loads and better user engagement.</p>
+          <ul class="tags"><li>React.js</li><li>JavaScript</li></ul>
         </div>
 
-        <div class="exp-panel" id="pp" role="tabpanel">
+        <div class="exp-card" data-aos="fade-left" data-aos-delay="300">
           <div class="exp-head">
             <div class="exp-logo pp">P</div>
             <div>
-              <h3>Tech Scholar <span>@ PhonePe Tech Scholars Program</span></h3>
-              <p class="exp-meta"><i class="fa fa-calendar"></i> Nov 2022 – Dec 2022 &nbsp;·&nbsp; with Crio</p>
+              <h3>Tech Scholar</h3>
+              <p class="exp-co">PhonePe × Crio</p>
             </div>
           </div>
-          <ul class="exp-list">
-            <li>Selected among the <b>top 100</b> in India.</li>
-            <li>Trained in CS fundamentals and <b>data structures &amp; algorithms</b>.</li>
-            <li>Built a <b>live API development project</b> under industry experts.</li>
-          </ul>
-          <ul class="tags"><li>DSA</li><li>APIs</li><li>Java</li></ul>
+          <p class="exp-meta"><span class="pill">Nov – Dec 2022</span></p>
+          <p class="exp-text">Selected among the top 100 in India. Trained in CS fundamentals and DSA, with a live API development project under industry experts.</p>
+          <ul class="tags"><li>DSA</li><li>APIs</li></ul>
         </div>
       </div>
+
     </div>
   </div>
 </section>
@@ -204,32 +187,32 @@
       <h2>What I work with</h2>
     </div>
     <div class="skill-grid">
-      <div class="skill-card" data-aos="flip-up">
+      <div class="skill-card" data-aos="fade-right">
         <div class="skill-icon"><i class="fa fa-cogs"></i></div>
         <h3>Backend</h3>
         <ul class="tags"><li>Java</li><li>Spring Boot</li><li>REST APIs</li><li>Microservices</li><li>JWT</li></ul>
       </div>
-      <div class="skill-card" data-aos="flip-up" data-aos-delay="80">
+      <div class="skill-card" data-aos="fade-up" data-aos-delay="80">
         <div class="skill-icon"><i class="fa fa-database"></i></div>
         <h3>Data &amp; Messaging</h3>
         <ul class="tags"><li>Apache Kafka</li><li>Redis</li><li>MySQL</li><li>PostgreSQL</li></ul>
       </div>
-      <div class="skill-card" data-aos="flip-up" data-aos-delay="160">
+      <div class="skill-card" data-aos="fade-left" data-aos-delay="160">
         <div class="skill-icon"><i class="fa fa-terminal"></i></div>
         <h3>Languages</h3>
         <ul class="tags"><li>Java</li><li>C++</li><li>C</li><li>JavaScript</li><li>React.js</li></ul>
       </div>
-      <div class="skill-card" data-aos="flip-up">
+      <div class="skill-card" data-aos="fade-right">
         <div class="skill-icon"><i class="fa fa-wrench"></i></div>
         <h3>Tools</h3>
         <ul class="tags"><li>Git</li><li>Jenkins</li><li>Jira</li><li>IntelliJ</li></ul>
       </div>
-      <div class="skill-card" data-aos="flip-up" data-aos-delay="80">
+      <div class="skill-card" data-aos="fade-up" data-aos-delay="80">
         <div class="skill-icon"><i class="fa fa-check-square-o"></i></div>
         <h3>Testing &amp; Process</h3>
         <ul class="tags"><li>JUnit</li><li>Unit Testing</li><li>Root Cause Analysis</li><li>Observability</li><li>Agile / Scrum</li></ul>
       </div>
-      <div class="skill-card" data-aos="flip-up" data-aos-delay="160">
+      <div class="skill-card" data-aos="fade-left" data-aos-delay="160">
         <div class="skill-icon"><i class="fa fa-sitemap"></i></div>
         <h3>CS Fundamentals</h3>
         <ul class="tags"><li>DSA</li><li>OOP</li><li>DBMS</li><li>Operating Systems</li><li>Computer Networks</li></ul>
@@ -449,16 +432,6 @@
     setTimeout(tick, wait);
   }
   setTimeout(tick, 2200);
-
-  // experience tabs
-  document.querySelectorAll('.exp-tab').forEach(function (t) {
-    t.addEventListener('click', function () {
-      document.querySelectorAll('.exp-tab').forEach(function (x) { x.classList.remove('active'); });
-      document.querySelectorAll('.exp-panel').forEach(function (x) { x.classList.remove('active'); });
-      t.classList.add('active');
-      document.getElementById(t.dataset.tab).classList.add('active');
-    });
-  });
 
   // count-up stats
   var counted = false;
