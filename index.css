@@ -664,3 +664,80 @@ input[type=checkbox]:checked + label {
 
 /* keep slide-in animations from causing sideways scroll */
 html, body { overflow-x: hidden; }
+
+/* ===== Projects cards ===== */
+.proj-wrap{ padding-bottom: 60px; }
+.proj-intro{ text-align:center; margin-left:0 !important; }
+.proj-grid{
+  display:grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 28px;
+}
+.proj-card{
+  display:flex; flex-direction:column;
+  background:#fff;
+  border-radius:16px;
+  overflow:hidden;
+  box-shadow: 0 6px 20px rgba(3,37,108,0.10);
+  border:1px solid #E6ECF3;
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+.proj-card:hover{
+  transform: translateY(-6px);
+  box-shadow: 0 14px 32px rgba(3,37,108,0.18);
+}
+.proj-media{
+  position:relative;
+  height:210px;
+  background:#E1E8EB;
+  overflow:hidden;
+  border-bottom:1px solid #E6ECF3;
+}
+.proj-media img{
+  width:100%; height:100%;
+  object-fit:cover; object-position: top center;
+  transition: transform .4s ease;
+}
+.proj-card:hover .proj-media img{ transform: scale(1.04); }
+.jd-media{ background: linear-gradient(135deg,#E0F7FA,#FFF8E1); }
+.jd-media img{ object-fit:contain; padding-top:14px; }
+.kyc-media svg{ width:100%; height:100%; display:block; }
+.proj-badge{
+  position:absolute; top:12px; left:12px;
+  background:rgba(255,255,255,0.95);
+  color:#03256C;
+  font: 600 12px 'Poppins', sans-serif;
+  padding:4px 12px;
+  border-radius:20px;
+  box-shadow:0 2px 6px rgba(0,0,0,0.12);
+}
+.proj-body{
+  display:flex; flex-direction:column; flex:1;
+  padding:20px 22px 22px;
+}
+.proj-body h4{ color:#03256C; margin-bottom:10px; }
+.proj-body p{ color:#444; font-size:14px; line-height:1.6; margin-bottom:14px; }
+.proj-tags{
+  list-style:none; padding:0; margin:0 0 18px;
+  display:flex; flex-wrap:wrap; gap:8px;
+}
+.proj-tags li{
+  font: 500 12px 'Poppins', sans-serif;
+  color:#03256C;
+  background:#EAF0FA;
+  padding:4px 10px;
+  border-radius:6px;
+}
+.proj-actions{ margin-top:auto; }
+.proj-btn{
+  display:inline-flex; align-items:center; gap:8px;
+  background:#03256C; color:#fff !important;
+  font: 500 14px 'Poppins', sans-serif;
+  padding:9px 18px;
+  border-radius:8px;
+  text-decoration:none;
+  transition: background .2s ease;
+}
+.proj-btn:hover{ background:#DA0037; }
+.proj-btn .fa{ padding:0; width:auto; font-size:16px; background:none; color:#fff; opacity:1; }
+.proj-media img.fill{ object-fit:cover; object-position:center top; height:100%; }

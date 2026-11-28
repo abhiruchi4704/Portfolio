@@ -257,83 +257,102 @@
     <h2>Projects</h2>
   </div>
 
-<div class="container">
+<div class="container proj-wrap">
 
+  <p class="cool proj-intro">Things I&rsquo;ve designed and built, from backend systems to product design.</p>
 
-  <!-- Section description -->
-  <p class="cool">Things I've designed and built, from backend systems to product design.</p>
+  <div class="proj-grid">
 
-  <!-- Grid row -->
-  <div class="row d-flex justify-content-center">
-
-    <!-- Grid column -->
-    <div data-aos="zoom-in-up" class="col-md-6 col-xl-5 mb-4">
-      <!--Featured image-->
-      <div class="view overlay rounded z-depth-2">
-        <img src="images/shop-savyy1.png" class="img-fluid" alt="Sample project image">
-        <img src="images/shop-savyy2.png" class="img-fluid" alt="Sample project image">
-        <a>
-          <div class="mask rgba-white-slight"></div>
-        </a>
+    <!-- Shop Savvy -->
+    <article data-aos="fade-up" class="proj-card">
+      <div class="proj-media">
+        <img src="images/shop-savyy2.png" alt="Shop Savvy product listing" style="object-position:center">
+        <span class="proj-badge">Full-stack</span>
       </div>
-      <!--Excerpt-->
-      <div class="card-body">
-        <a href="" class="green-text"></a>
-
-        <h4 class="font-weight-bold mb-3">Shop Savvy</h4>
-        <p>E-commerce platform with multiple product categories (books, electronics, clothing and more), a payment gateway and secure authentication. Optimized backend services, reducing query response times by 15%.
-           <br>
-          <b> Tech Stack: React.js | Java | Spring Boot | MySQL</b>
-        </p>
-        <a href="https://github.com/abhiruchi4704/Shop-Savvy.git" class="btn btn-success btn-rounded btn-md">  See Project</a>
-
-
-
-
+      <div class="proj-body">
+        <h4>Shop Savvy</h4>
+        <p>E-commerce platform with multiple product categories, a payment gateway and secure authentication. Optimized backend services, cutting query response times by <b>15%</b>.</p>
+        <ul class="proj-tags">
+          <li>Java</li><li>Spring Boot</li><li>MySQL</li><li>React.js</li>
+        </ul>
+        <div class="proj-actions">
+          <a href="https://github.com/abhiruchi4704/Shop-Savvy" target="_blank" rel="noopener" class="proj-btn"><i class="fa fa-github"></i> View Code</a>
+        </div>
       </div>
-    </div>
-    <!-- Grid column -->
+    </article>
 
-    <!-- Grid column -->
-    <div data-aos="zoom-in-up" class="col-md-6 col-xl-5 mb-4">
-      <div class="card-body">
-        <h4 class="font-weight-bold mb-3">KYC Platform</h4>
-        <p>KYC system with Admin and Customer portals: users submit their verification details, and admins review and approve them.
-          <br>
-          <b> Tech Stack: Spring Boot | MySQL | React.js</b>
-        </p>
+    <!-- KYC Platform -->
+    <article data-aos="fade-up" data-aos-delay="100" class="proj-card">
+      <div class="proj-media kyc-media" aria-hidden="true">
+        <svg viewBox="0 0 400 225" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="kycbg" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#03256C"/><stop offset="1" stop-color="#1768AC"/>
+            </linearGradient>
+          </defs>
+          <rect width="400" height="225" fill="url(#kycbg)"/>
+          <g transform="translate(34,34)">
+            <rect width="150" height="160" rx="12" fill="#fff"/>
+            <text x="14" y="24" font-family="Poppins,sans-serif" font-size="11" font-weight="700" fill="#03256C">Customer Portal</text>
+            <rect x="14" y="38" width="122" height="44" rx="6" fill="#E8EEF7"/>
+            <circle cx="36" cy="60" r="12" fill="#9DB4D6"/>
+            <rect x="56" y="50" width="66" height="7" rx="3" fill="#9DB4D6"/>
+            <rect x="56" y="63" width="44" height="7" rx="3" fill="#C5D3E8"/>
+            <rect x="14" y="92" width="122" height="10" rx="4" fill="#E8EEF7"/>
+            <rect x="14" y="108" width="122" height="10" rx="4" fill="#E8EEF7"/>
+            <rect x="14" y="128" width="122" height="20" rx="10" fill="#DA0037"/>
+            <text x="75" y="142" text-anchor="middle" font-family="Poppins,sans-serif" font-size="9" font-weight="600" fill="#fff">Submit details</text>
+          </g>
+          <path d="M192 114 h18" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+          <path d="M206 107 l8 7 l-8 7" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          <g transform="translate(222,34)">
+            <rect width="146" height="160" rx="12" fill="#fff"/>
+            <text x="14" y="24" font-family="Poppins,sans-serif" font-size="11" font-weight="700" fill="#03256C">Admin Review</text>
+            <rect x="14" y="38" width="118" height="28" rx="6" fill="#E8F6EF"/>
+            <rect x="22" y="48" width="54" height="7" rx="3" fill="#9DB4D6"/>
+            <circle cx="116" cy="52" r="8" fill="#01937C"/>
+            <path d="M112 52 l3 3 l5 -6" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <rect x="14" y="72" width="118" height="28" rx="6" fill="#E8F6EF"/>
+            <rect x="22" y="82" width="64" height="7" rx="3" fill="#9DB4D6"/>
+            <circle cx="116" cy="86" r="8" fill="#01937C"/>
+            <path d="M112 86 l3 3 l5 -6" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <rect x="14" y="106" width="118" height="28" rx="6" fill="#FFF4E5"/>
+            <rect x="22" y="116" width="48" height="7" rx="3" fill="#9DB4D6"/>
+            <circle cx="116" cy="120" r="8" fill="#F4A100"/>
+            <rect x="112" y="119" width="8" height="2.5" rx="1" fill="#fff"/>
+            <text x="73" y="150" text-anchor="middle" font-family="Poppins,sans-serif" font-size="9" font-weight="600" fill="#01937C">2 approved &#183; 1 pending</text>
+          </g>
+        </svg>
+        <span class="proj-badge">Backend</span>
       </div>
-    </div>
-    <!-- Grid column -->
+      <div class="proj-body">
+        <h4>KYC Platform</h4>
+        <p>KYC verification system with separate Admin and Customer portals. Customers submit their verification details, and admins review, approve or reject them.</p>
+        <ul class="proj-tags">
+          <li>Spring Boot</li><li>MySQL</li><li>React.js</li>
+        </ul>
+      </div>
+    </article>
+
+    <!-- Just-Deal -->
+    <article data-aos="fade-up" data-aos-delay="200" class="proj-card">
+      <div class="proj-media jd-media">
+        <img src="images/just-deal1.png" alt="Just-Deal app design">
+        <span class="proj-badge">UI/UX</span>
+      </div>
+      <div class="proj-body">
+        <h4>Just-Deal</h4>
+        <p>Functional prototype for a classifieds marketplace for NMIT students: browse, search, list, buy and sell products, with in-app chat between buyers and sellers.</p>
+        <ul class="proj-tags">
+          <li>Figma</li><li>Prototyping</li>
+        </ul>
+        <div class="proj-actions">
+          <a href="https://www.figma.com/proto/ycwfx2rtqWDJZ4Fju5tjuP/Untitled?node-id=1-1833&amp;starting-point-node-id=1%3A1833" target="_blank" rel="noopener" class="proj-btn"><i class="fa fa-paint-brush"></i> View Design</a>
+        </div>
+      </div>
+    </article>
 
   </div>
-  <!-- Grid row -->
-
-  <!-- Grid row -->
-  <div class="row d-flex justify-content-center">
-
-    <!-- Grid column -->
-    <div data-aos="zoom-in-up" class="col-md-6 col-xl-5 mb-4">
-      <!--Featured image-->
-      <div class="view overlay rounded z-depth-2">
-        <img src="images/just-deal1.png" class="img-fluid" alt="Just-Deal app design">
-      </div>
-      <!--Excerpt-->
-      <div class="card-body">
-        <h4 class="font-weight-bold mb-3">Just-Deal</h4>
-        <p>A functional prototype for a classifieds marketplace for NMIT college students: browse, search, list, buy and sell products, with in-app communication between buyers and sellers. <br>
-          <b> Tech Stack: Figma</b>
-        </p>
-        <a href="https://www.figma.com/proto/ycwfx2rtqWDJZ4Fju5tjuP/Untitled?node-id=1-1833&starting-point-node-id=1%3A1833" class="btn btn-success btn-rounded btn-md"> See Design</a>
-      </div>
-    </div>
-    <!-- Grid column -->
-
-    <!-- Grid column -->
-    <div class="col-md-6 col-xl-5 mb-4"></div>
-
-  </div>
-  <!-- Grid row -->
 </div>
 
 <section class="E-education">
